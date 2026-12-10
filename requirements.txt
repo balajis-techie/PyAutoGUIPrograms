@@ -2,3 +2,5 @@ pyautogui
 Pillow
 pyperclip
 openpyxl
+playwright
+chromium

@@ -122,7 +122,7 @@ def main() -> None:
     pyautogui.hotkey("ctrl", "v")
     pyautogui.press("enter")
     print("Waiting for the weather page to load...")
-    time.sleep(15)
+    time.sleep(10)
 
     details = extract_weather_details(copy_weather_page_text())
     print("Weather details copied:", details)
